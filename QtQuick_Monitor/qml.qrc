@@ -1,0 +1,45 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>qtQuickControls.conf</file>
+        <file>camera/MyCamera.qml</file>
+        <file>desktop/MyDesktop.qml</file>
+        <file>wireless/MyWireless.qml</file>
+        <file>wireless/imges/level0.png</file>
+        <file>wireless/imges/level1.png</file>
+        <file>wireless/imges/level2.png</file>
+        <file>wireless/imges/level3.png</file>
+        <file>wireless/imges/level4.png</file>
+        <file>wireless/imges/level5.png</file>
+        <file>wireless/imges/refresh.png</file>
+        <file>wireless/MyWifiKeyInput.qml</file>
+        <file>file/MyFile.qml</file>
+        <file>file/images/folder.png</file>
+        <file>file/images/next.png</file>
+        <file>file/images/other_file.png.png</file>
+        <file>desktop/images/bell.png</file>
+        <file>desktop/images/camera_app.png</file>
+        <file>desktop/images/close.png</file>
+        <file>desktop/images/file_app.png</file>
+        <file>desktop/images/pause.png</file>
+        <file>desktop/images/play.png</file>
+        <file>desktop/images/poweroff.png</file>
+        <file>desktop/images/reboot.png</file>
+        <file>desktop/images/settings_app.png</file>
+        <file>desktop/images/tcp.png</file>
+        <file>desktop/images/wirless_app.png</file>
+        <file>tcpserver/MyTcpserver.qml</file>
+        <file>tcpserver/images/leftMessagebg.png</file>
+        <file>tcpserver/images/refresh.png</file>
+        <file>tcpserver/images/remove.png</file>
+        <file>tcpserver/images/rightMessagebg.png</file>
+        <file>setting/Setting.qml</file>
+        <file>setting/images/bell.png</file>
+        <file>setting/images/close.png</file>
+        <file>setting/images/poweroff.png</file>
+        <file>setting/images/reboot.png</file>
+        <file>tcpserver/images/boy.jpg</file>
+        <file>desktop/images/selected.png</file>
+        <file>tcpserver/images/person.jpg</file>
+    </qresource>
+</RCC>
